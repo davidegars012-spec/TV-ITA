@@ -24,8 +24,8 @@ della build. Non modifica il player, i moduli nativi o la logica delle playlist:
   in focus.
 - **Ricerca e Preferiti** — campo di ricerca e card risultato in vetro, con bordo accent
   quando la D-pad si ferma sopra.
-- **Impostazioni e componenti condivisi** — righe, pulsanti, chip, search bar e card
-  usano gli stessi token glass.
+- **Impostazioni** — righe in vetro con bordo luminoso e alone accent quando la D-pad
+  le seleziona.
 
 Il vetro è **theme-aware**: funziona su Dark, Light, Pitch Black e con i colori dinamici
 Material You, perché i token derivano dal tema attivo invece di essere hardcoded.
